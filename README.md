@@ -1,2 +1,2 @@
 # RestartRemotePC
-Basic PowerShell script to restart mulitple computers remotely.
+Basic PowerShell script to restart mulitple Windows computers remotely.

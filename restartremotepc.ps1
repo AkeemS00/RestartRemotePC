@@ -23,4 +23,4 @@ foreach ($computer in $PCList) {
     Write-Host "" 
 }
 
-#akeem.smiley, 2025
+#AkeemS00, 2026
